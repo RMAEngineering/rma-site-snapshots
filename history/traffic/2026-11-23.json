@@ -1,0 +1,429 @@
+{
+ "weekStart": "2026-11-23",
+ "weekEnd": "2026-11-29",
+ "generatedAt": "2026-11-30T23:55:16.334Z",
+ "flags": [],
+ "sources": {
+  "ga4": "ok",
+  "gsc": "ok"
+ },
+ "week": {
+  "weekStart": "2026-11-23",
+  "weekEnd": "2026-11-29",
+  "us": {
+   "visitors": 174,
+   "pageviews": 259
+  },
+  "referrers": {
+   "": {
+    "visitors": 106,
+    "pageviews": 171
+   },
+   "google.com": {
+    "visitors": 73,
+    "pageviews": 81
+   },
+   "chatgpt.com": {
+    "visitors": 0,
+    "pageviews": 0
+   },
+   "bing.com": {
+    "visitors": 3,
+    "pageviews": 3
+   },
+   "linkedin.com": {
+    "visitors": 0,
+    "pageviews": 0
+   },
+   "duckduckgo.com": {
+    "visitors": 1,
+    "pageviews": 1
+   },
+   "other": {
+    "visitors": 3,
+    "pageviews": 3
+   }
+  },
+  "groups": {
+   "adPages": {
+    "visitors": 89,
+    "pageviews": 110
+   },
+   "deepPages": {
+    "visitors": 38,
+    "pageviews": 42
+   },
+   "thankYou": {
+    "visitors": 1,
+    "pageviews": 1
+   },
+   "blog": {
+    "visitors": 32,
+    "pageviews": 33
+   },
+   "metro": {
+    "visitors": 7,
+    "pageviews": 8
+   }
+  },
+  "pages": {
+   "/contact-us": {
+    "visitors": 59,
+    "pageviews": 77
+   },
+   "/inventors": {
+    "visitors": 30,
+    "pageviews": 33
+   },
+   "/": {
+    "visitors": 39,
+    "pageviews": 59
+   },
+   "/our-approach": {
+    "visitors": 15,
+    "pageviews": 17
+   },
+   "/reality-check": {
+    "visitors": 2,
+    "pageviews": 2
+   },
+   "/about-us": {
+    "visitors": 5,
+    "pageviews": 5
+   },
+   "/services/design-services": {
+    "visitors": 4,
+    "pageviews": 4
+   },
+   "/services": {
+    "visitors": 1,
+    "pageviews": 1
+   },
+   "/blog/prototype-cost": {
+    "visitors": 10,
+    "pageviews": 11
+   },
+   "/services/manufacturing-services": {
+    "visitors": 4,
+    "pageviews": 4
+   },
+   "/new-jersey-product-development": {
+    "visitors": 1,
+    "pageviews": 2
+   },
+   "/blog/injection-molding-costs": {
+    "visitors": 5,
+    "pageviews": 5
+   },
+   "/blog/inventhelp-alternatives": {
+    "visitors": 4,
+    "pageviews": 4
+   },
+   "/services/prototyping-services": {
+    "visitors": 2,
+    "pageviews": 3
+   },
+   "/blog/how-to-choose-product-development-company": {
+    "visitors": 1,
+    "pageviews": 1
+   },
+   "/inventors/thank-you": {
+    "visitors": 1,
+    "pageviews": 1
+   },
+   "/philadelphia-product-development": {
+    "visitors": 1,
+    "pageviews": 1
+   },
+   "/industries/consumer-products": {
+    "visitors": 2,
+    "pageviews": 3
+   },
+   "/industries/entrepreneurs": {
+    "visitors": 1,
+    "pageviews": 1
+   },
+   "/faq": {
+    "visitors": 1,
+    "pageviews": 1
+   },
+   "/blog": {
+    "visitors": 2,
+    "pageviews": 2
+   },
+   "/industries": {
+    "visitors": 1,
+    "pageviews": 1
+   },
+   "/nyc-prototype-development": {
+    "visitors": 3,
+    "pageviews": 3
+   },
+   "/blog/invention-idea-no-money": {
+    "visitors": 2,
+    "pageviews": 2
+   },
+   "/blog/how-much-does-it-cost-to-develop-a-product": {
+    "visitors": 3,
+    "pageviews": 3
+   },
+   "/boston-product-development": {
+    "visitors": 0,
+    "pageviews": 0
+   },
+   "/blog/patent-before-prototype": {
+    "visitors": 0,
+    "pageviews": 0
+   },
+   "/blog/product-development-firms-compared-2026": {
+    "visitors": 2,
+    "pageviews": 2
+   },
+   "/industries/assembly-house": {
+    "visitors": 0,
+    "pageviews": 0
+   },
+   "/los-angeles-product-development": {
+    "visitors": 1,
+    "pageviews": 1
+   },
+   "/industries/research-development": {
+    "visitors": 0,
+    "pageviews": 0
+   },
+   "/blog/material-selection-plastics-vs-metals-vs-composites": {
+    "visitors": 0,
+    "pageviews": 0
+   },
+   "/blog/ai-render-vs-product-design": {
+    "visitors": 0,
+    "pageviews": 0
+   },
+   "/blog/how-to-validate-a-product-idea": {
+    "visitors": 0,
+    "pageviews": 0
+   },
+   "/denver-product-development": {
+    "visitors": 1,
+    "pageviews": 1
+   },
+   "/blog/overseas-vs-domestic-manufacturing-for-startups": {
+    "visitors": 1,
+    "pageviews": 1
+   },
+   "/industries/automotive": {
+    "visitors": 0,
+    "pageviews": 0
+   },
+   "/careers": {
+    "visitors": 1,
+    "pageviews": 1
+   },
+   "/chicago-product-development": {
+    "visitors": 0,
+    "pageviews": 0
+   },
+   "/industries/robotics": {
+    "visitors": 0,
+    "pageviews": 0
+   },
+   "/blog/5-key-considerations-design-for-manufacturability": {
+    "visitors": 0,
+    "pageviews": 0
+   },
+   "/blog/from-idea-to-prototype-checklist": {
+    "visitors": 1,
+    "pageviews": 1
+   },
+   "/blog/how-to-prototype-your-invention": {
+    "visitors": 0,
+    "pageviews": 0
+   },
+   "/blog/license-vs-build-invention": {
+    "visitors": 1,
+    "pageviews": 1
+   },
+   "/blog/tariffs-domestic-vs-overseas-manufacturing-2026": {
+    "visitors": 0,
+    "pageviews": 0
+   },
+   "/privacy-policy": {
+    "visitors": 0,
+    "pageviews": 0
+   },
+   "/blog/3d-printing-vs-cnc-machining": {
+    "visitors": 0,
+    "pageviews": 0
+   },
+   "/blog/how-to-turn-your-idea-into-a-product": {
+    "visitors": 0,
+    "pageviews": 0
+   },
+   "/blog/invention-idea-first-30-days": {
+    "visitors": 1,
+    "pageviews": 1
+   },
+   "/blog/who-owns-your-product-idea-ip": {
+    "visitors": 0,
+    "pageviews": 0
+   },
+   "/blog/design-for-manufacturing-guide": {
+    "visitors": 1,
+    "pageviews": 1
+   },
+   "/blog/first-time-inventor-mistakes": {
+    "visitors": 0,
+    "pageviews": 0
+   },
+   "/blog/provisional-vs-utility-patents": {
+    "visitors": 0,
+    "pageviews": 0
+   },
+   "/blog/sketch-to-shelf-timeline": {
+    "visitors": 0,
+    "pageviews": 0
+   },
+   "/checkout": {
+    "visitors": 1,
+    "pageviews": 1
+   },
+   "/a-comprehensive-guide-to-plastic-manufacturing-processes": {
+    "visitors": 1,
+    "pageviews": 1
+   },
+   "/blog/aW5qZWN0aW": {
+    "visitors": 0,
+    "pageviews": 0
+   },
+   "/blog/product-development-glossary": {
+    "visitors": 0,
+    "pageviews": 0
+   },
+   "/downloads/rma-engineering.com/contact-us": {
+    "visitors": 0,
+    "pageviews": 0
+   },
+   "/prototyping-services": {
+    "visitors": 0,
+    "pageviews": 0
+   }
+  },
+  "pathOverflow": {
+   "visitors": 1,
+   "pageviews": 1
+  },
+  "noReferrer": {
+   "total": 240,
+   "us": 106,
+   "nonUs": 134
+  },
+  "botShareNoReferrer": 0.558,
+  "chatgptPages": [],
+  "ga4": {
+   "sessions": 214,
+   "users": 203,
+   "keyEvents": 7,
+   "bySource": {
+    "google/cpc": {
+     "sessions": 77,
+     "users": 74,
+     "keyEvents": 7
+    },
+    "google/organic": {
+     "sessions": 8,
+     "users": 7,
+     "keyEvents": 0
+    },
+    "(direct)/(none)": {
+     "sessions": 104,
+     "users": 101,
+     "keyEvents": 0
+    },
+    "chatgpt.com/referral": {
+     "sessions": 14,
+     "users": 12,
+     "keyEvents": 0
+    },
+    "bing/organic": {
+     "sessions": 4,
+     "users": 3,
+     "keyEvents": 0
+    },
+    "linkedin": {
+     "sessions": 0,
+     "users": 0,
+     "keyEvents": 0
+    },
+    "other": {
+     "sessions": 7,
+     "users": 6,
+     "keyEvents": 0
+    }
+   },
+   "topSources": [
+    {
+     "sourceMedium": "(direct)/(none)",
+     "sessions": 104
+    },
+    {
+     "sourceMedium": "google/cpc",
+     "sessions": 77
+    },
+    {
+     "sourceMedium": "chatgpt.com/ai-assistant",
+     "sessions": 14
+    },
+    {
+     "sourceMedium": "google/organic",
+     "sessions": 8
+    },
+    {
+     "sourceMedium": "bing/organic",
+     "sessions": 4
+    },
+    {
+     "sourceMedium": "nav/(not set)",
+     "sessions": 2
+    },
+    {
+     "sourceMedium": "(data not available)/(data not available)",
+     "sessions": 1
+    },
+    {
+     "sourceMedium": "ai/(not set)",
+     "sessions": 1
+    },
+    {
+     "sourceMedium": "duckduckgo/organic",
+     "sessions": 1
+    },
+    {
+     "sourceMedium": "m.facebook.com/referral",
+     "sessions": 1
+    }
+   ],
+   "events": {
+    "form_submit": 7,
+    "form_step2_complete": 6,
+    "booking_confirmed": 3,
+    "generate_lead": 1,
+    "idea_submit": 6
+   },
+   "leads": 15,
+   "provisional": true
+  }
+ },
+ "gsc": {
+  "weekStart": "2026-11-23",
+  "weekEnd": "2026-11-29",
+  "clicks": 3,
+  "impressions": 1110,
+  "ctr": 0.0027,
+  "position": 21.1,
+  "brand": {
+   "clicks": 1,
+   "impressions": 24
+  },
+  "provisional": true
+ }
+}
